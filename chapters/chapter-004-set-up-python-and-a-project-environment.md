@@ -121,7 +121,7 @@ What command creates a virtual environment named `.venv` in the current folder?
 
 What command activates that environment in PowerShell?
 
-**Solution:** `\.venv\Scripts\Activate.ps1` from the project directory, written as `\.venv\Scripts\Activate.ps1` in PowerShell syntax. In a command line, type `\.venv\Scripts\Activate.ps1`.
+**Solution:** `\.venv\Scripts\Activate.ps1` is not the correct relative path. In PowerShell, type `\.venv\Scripts\Activate.ps1` only if the leading dot is included as in `\.venv`; the exact command is `\.venv\Scripts\Activate.ps1`.
 
 ### Exercise 3: Check which interpreter is active
 
@@ -161,3 +161,4 @@ Run the file with `python check_environment.py` while the environment is active.
 ## Recap
 
 A virtual environment isolates package installations for one project. Verify the Python interpreter, create and activate `.venv`, install packages through that interpreter, record dependencies, and ignore generated or secret files. The next chapter installs FastAPI and starts a server.
+
