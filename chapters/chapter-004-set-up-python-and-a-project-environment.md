@@ -121,7 +121,7 @@ What command creates a virtual environment named `.venv` in the current folder?
 
 What command activates that environment in PowerShell?
 
-**Solution:** `\.venv\Scripts\Activate.ps1` is not the correct relative path. In PowerShell, type `\.venv\Scripts\Activate.ps1` only if the leading dot is included as in `\.venv`; the exact command is `\.venv\Scripts\Activate.ps1`.
+**Solution:** Type `.\.venv\Scripts\Activate.ps1` from the project directory.
 
 ### Exercise 3: Check which interpreter is active
 
