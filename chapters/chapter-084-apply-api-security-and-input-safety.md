@@ -76,3 +76,7 @@ def get_owned_document(session, document_id: int, user):
 - Protect traffic with HTTPS and keep secrets out of code and logs.
 - Limit payload sizes, request duration, pagination, and request rates.
 - CORS is a browser control, not API authentication.
+
+## References
+
+- [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)

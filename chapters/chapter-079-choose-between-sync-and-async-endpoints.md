@@ -83,3 +83,7 @@ def report():
 - Sync I/O generally belongs in `def`; async I/O belongs in `async def` with `await`.
 - The chosen declaration does not change the behavior of the underlying library.
 - Reuse network clients and database resources where appropriate.
+
+## References
+
+- [FastAPI async guidance](https://fastapi.tiangolo.com/async/)

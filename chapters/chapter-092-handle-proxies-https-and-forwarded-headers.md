@@ -62,3 +62,7 @@ The network firewall should also prevent public clients from reaching the app po
 - Trust only the proxy addresses that sanitize and set those headers.
 - Terminate HTTPS at a trusted edge and preserve secure cookie settings.
 - Keep backend access restricted and configure path prefixes consistently.
+
+## References
+
+- [FastAPI behind a proxy](https://fastapi.tiangolo.com/advanced/behind-a-proxy/)

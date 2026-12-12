@@ -81,3 +81,7 @@ def categories(response: Response):
 - Use HTTP cache headers for responses where client or proxy caching is appropriate.
 - Make cache keys include every input and identity that affects the result.
 - Keep sensitive or personalized responses out of shared public caches.
+
+## References
+
+- [HTTP caching](https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching)

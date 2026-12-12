@@ -99,3 +99,7 @@ def find_item(session, item_id: int):
 - Add a request ID for correlation and validate any client-supplied ID.
 - Keep secrets and sensitive request data out of logs.
 - Keep logs structured and avoid duplicate noise.
+
+## References
+
+- [Python logging](https://docs.python.org/3/library/logging.html)

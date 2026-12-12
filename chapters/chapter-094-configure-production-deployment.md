@@ -70,3 +70,7 @@ A new release adds a nullable `nickname` field and updates one API route. List a
 - Put the app behind a trusted HTTPS edge and restrict internal ports.
 - Test, build, migrate, stage, release, and monitor in a repeatable sequence.
 - Plan backups, restores, and rollback before an incident.
+
+## References
+
+- [FastAPI deployment concepts](https://fastapi.tiangolo.com/deployment/concepts/)

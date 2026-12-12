@@ -85,3 +85,7 @@ def readiness():
 - Combine logs, metrics, and traces to understand failures.
 - Keep health checks fast and their responses free of sensitive details.
 - Avoid high-cardinality or private labels in metrics.
+
+## References
+
+- [FastAPI middleware](https://fastapi.tiangolo.com/tutorial/middleware/)

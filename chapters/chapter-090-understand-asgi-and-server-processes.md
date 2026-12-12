@@ -62,3 +62,7 @@ Your application runs 3 workers. Each worker may open up to 15 database connecti
 - Development reload and production process management have different goals.
 - Worker count multiplies memory and connection pools.
 - Use shared storage for data that must be consistent across workers.
+
+## References
+
+- [ASGI specification](https://asgi.readthedocs.io/en/latest/)

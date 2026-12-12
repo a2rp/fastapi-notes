@@ -111,3 +111,7 @@ async def exchange_rate(client: httpx.AsyncClient = Depends(get_http_client)):
 - Set timeouts, connection limits, and predictable error mappings.
 - Validate external responses and never fetch arbitrary caller-supplied URLs.
 - Retry only safe operations with bounded backoff.
+
+## References
+
+- [HTTPX async support](https://www.python-httpx.org/async/)

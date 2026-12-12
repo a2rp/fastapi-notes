@@ -98,3 +98,7 @@ def test_greeting_websocket():
 - ASGI transport can test HTTP endpoints without a server process.
 - Test WebSockets with a managed connection context.
 - Isolate async database sessions and run lifespan setup when required.
+
+## References
+
+- [FastAPI async tests](https://fastapi.tiangolo.com/advanced/async-tests/)

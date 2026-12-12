@@ -119,3 +119,7 @@ Use a response model that exposes only public profile values when returning `pro
 - Define explicit update and response schemas.
 - Scope resource queries by the authenticated owner where appropriate.
 - Keep private and internal fields out of public responses.
+
+## References
+
+- [OWASP API Security Top 10](https://owasp.org/API-Security/editions/2023/en/0x00-header/)

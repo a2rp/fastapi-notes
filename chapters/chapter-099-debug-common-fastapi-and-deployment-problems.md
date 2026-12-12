@@ -76,3 +76,7 @@ Ask for:
 - Diagnose by layer instead of changing several things at once.
 - Protect logs and keep internal tracebacks out of public responses.
 - Add a regression test after fixing a confirmed issue.
+
+## References
+
+- [FastAPI debugging](https://fastapi.tiangolo.com/tutorial/debugging/)

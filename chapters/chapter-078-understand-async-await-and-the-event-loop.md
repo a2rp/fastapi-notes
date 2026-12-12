@@ -122,3 +122,7 @@ asyncio.run(main())
 - Async helps with I/O waits when libraries are async-compatible.
 - Blocking calls inside async code stall other tasks.
 - CPU-heavy work needs a separate strategy from async I/O.
+
+## References
+
+- [Python asyncio](https://docs.python.org/3/library/asyncio.html)

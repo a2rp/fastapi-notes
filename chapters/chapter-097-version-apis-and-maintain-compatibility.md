@@ -82,3 +82,7 @@ The route can return `description=None` for existing records until data is added
 - Use explicit versions for genuinely breaking contract changes.
 - Communicate deprecation timelines and migration paths.
 - Keep API schemas separate from database models.
+
+## References
+
+- [FastAPI bigger applications](https://fastapi.tiangolo.com/tutorial/bigger-applications/)

@@ -81,3 +81,7 @@ def test_lifespan_state():
 - Align server graceful timeout with the container or process manager's shutdown window.
 - Use durable job infrastructure for work that must survive restarts.
 - Test startup and cleanup paths, not just endpoint responses.
+
+## References
+
+- [FastAPI lifespan events](https://fastapi.tiangolo.com/advanced/events/)

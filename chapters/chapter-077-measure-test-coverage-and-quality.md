@@ -107,3 +107,7 @@ def test_limit_boundaries(client, limit, status):
 - Add tests for meaningful branches and boundary values.
 - Prefer strong, clear assertions over chasing a percentage.
 - Keep test state reproducible and generated reports out of source control unless needed.
+
+## References
+
+- [Coverage.py documentation](https://coverage.readthedocs.io/en/latest/)

@@ -98,3 +98,7 @@ A service can raise `CustomerMissing()` when lookup returns no record. A route t
 - Register focused handlers to map them into stable HTTP contracts.
 - Keep internal details in server-side logs, not client responses.
 - Keep business logic out of generic error formatting.
+
+## References
+
+- [Handling errors](https://fastapi.tiangolo.com/tutorial/handling-errors/)

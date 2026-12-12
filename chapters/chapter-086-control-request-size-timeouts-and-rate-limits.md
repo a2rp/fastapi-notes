@@ -85,3 +85,7 @@ An API allows 10 login attempts per account in a 15-minute period. Describe the 
 - Set timeouts for network and database operations.
 - Use shared, atomic rate-limit state when running multiple workers.
 - Return clear 413 or 429 responses and size limits to dependency capacity.
+
+## References
+
+- [Starlette middleware](https://www.starlette.io/middleware/)

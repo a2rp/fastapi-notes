@@ -268,3 +268,7 @@ def test_complete_task():
 ## Recap
 
 You built a small API that validates input, stores tasks, returns a controlled response shape, pages results, and handles missing records. You also exercised it with tests. The same building blocks—routes, schemas, dependencies, database sessions, and tests—form the foundation of larger FastAPI services.
+
+## References
+
+- [FastAPI tutorial](https://fastapi.tiangolo.com/tutorial/)

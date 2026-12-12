@@ -83,3 +83,7 @@ def timed_report():
 - Inspect database and external-service time, not only Python functions.
 - Use query plans and representative workloads to guide indexes and caching.
 - Compare latency percentiles and monitor resource costs after a change.
+
+## References
+
+- [Python profiling](https://docs.python.org/3/library/profile.html)

@@ -84,3 +84,7 @@ A payment creation transaction should insert this record and the payment togethe
 - Use durable idempotency keys for non-idempotent actions such as payment creation.
 - Scope keys, define expiry, and reject conflicting reuse clearly.
 - Enforce uniqueness in the database to handle concurrent retries.
+
+## References
+
+- [HTTP methods and idempotency](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)

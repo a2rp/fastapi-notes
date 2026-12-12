@@ -93,3 +93,7 @@ async def customer(customer_id: int):
 - Prefer async libraries; use a worker thread when a synchronous I/O library is unavoidable.
 - Choose processes or job workers for long CPU-heavy work.
 - Use timeouts and understand that in-process background tasks are not durable.
+
+## References
+
+- [FastAPI async guidance](https://fastapi.tiangolo.com/async/)

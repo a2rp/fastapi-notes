@@ -107,3 +107,7 @@ Request `http://localhost:9000/health` from the host.
 - Keep build context small and exclude secrets and local files.
 - Run the application as a non-root user and provide configuration at runtime.
 - Map ports explicitly and rebuild images to incorporate maintained base and dependency versions.
+
+## References
+
+- [FastAPI Docker deployment](https://fastapi.tiangolo.com/deployment/docker/)

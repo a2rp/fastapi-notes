@@ -93,3 +93,7 @@ After deployment:
 - Build once and promote an identifiable artifact.
 - Protect secrets and restrict workflow permissions.
 - Add post-deployment smoke checks and monitoring.
+
+## References
+
+- [GitHub Actions documentation](https://docs.github.com/en/actions)

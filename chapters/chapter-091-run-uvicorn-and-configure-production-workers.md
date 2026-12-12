@@ -81,3 +81,7 @@ Also account for migration jobs, scheduled workers, administrative sessions, and
 - Worker processes have separate memory and resource pools.
 - Use import strings when running multiple workers.
 - Choose workers and pool sizes from measured capacity and platform guidance.
+
+## References
+
+- [Uvicorn deployment](https://www.uvicorn.org/deployment/)
