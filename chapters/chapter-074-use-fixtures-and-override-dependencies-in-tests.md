@@ -142,3 +142,7 @@ def logged_in_client():
 - Dependency overrides replace a real dependency at the application boundary.
 - Clean overrides even when tests fail.
 - Point tests at isolated databases and reset their state predictably.
+
+## References
+
+- [Testing dependencies](https://fastapi.tiangolo.com/advanced/testing-dependencies/)

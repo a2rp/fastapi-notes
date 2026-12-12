@@ -188,3 +188,7 @@ def count_notes(session: Session = Depends(get_session)):
 - Create and close a session for each request through a `yield` dependency.
 - `add()` stages changes, `commit()` persists them, and `rollback()` cancels a failed transaction.
 - Keep credentials in configuration and match sync or async routes to the database API you use.
+
+## References
+
+- [SQLAlchemy session basics](https://docs.sqlalchemy.org/en/20/orm/session_basics.html)

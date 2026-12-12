@@ -147,3 +147,7 @@ def complete_task(task_id: int, session: Session = Depends(get_session)):
 - Use `201` for creation and `404` when a requested record is absent.
 - Use `exclude_unset=True` to distinguish omitted patch fields from provided fields.
 - Commit changes, refresh generated values, and return only the public response fields.
+
+## References
+
+- [SQLAlchemy ORM tutorial](https://docs.sqlalchemy.org/en/20/tutorial/orm_data_manipulation.html)

@@ -131,3 +131,7 @@ class TaskService:
 - Routes handle HTTP, services handle use cases, and repositories group data access.
 - Keep transaction ownership clear and avoid commits hidden in multiple layers.
 - Use abstractions when they improve clarity, not just because a pattern exists.
+
+## References
+
+- [FastAPI bigger applications](https://fastapi.tiangolo.com/tutorial/bigger-applications/)

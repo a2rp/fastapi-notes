@@ -121,3 +121,7 @@ print(verify("not-a-token"))  # None
 ## Recap
 
 JWTs carry signed claims but are not encrypted. Use short expiration, strong secret or key management, fixed algorithms, and validation for signature, issuer, audience, expiry, and subject. Treat tokens as secrets and still perform authorization checks. Next, add OAuth2 scopes to express permissions.
+
+## References
+
+- [OAuth2 JWT tokens](https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/)

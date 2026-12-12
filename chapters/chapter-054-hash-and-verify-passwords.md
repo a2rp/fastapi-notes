@@ -83,3 +83,7 @@ print(authenticate("ira", "incorrect"))                            # False
 ## Recap
 
 Store only password hashes created by a dedicated, maintained password-hashing library. Use a modern adaptive algorithm, verify through that library, avoid account enumeration, and plan rate limits and hash upgrades. Next, understand bearer tokens and protect routes with them.
+
+## References
+
+- [FastAPI OAuth2 password hashing](https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/)

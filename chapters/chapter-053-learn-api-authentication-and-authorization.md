@@ -86,3 +86,7 @@ def private_report(user: dict = Depends(get_verified_user)):
 ## Recap
 
 Authentication verifies who is calling; authorization checks what that identity can do. Derive identity from verified credentials, enforce least privilege on the server, and never trust client-supplied roles. Next, protect stored passwords with hashing.
+
+## References
+
+- [Security introduction](https://fastapi.tiangolo.com/tutorial/security/)

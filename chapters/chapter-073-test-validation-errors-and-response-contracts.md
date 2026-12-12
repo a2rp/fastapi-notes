@@ -108,3 +108,7 @@ def test_account_does_not_expose_password_hash():
 - Verify response shape and ensure internal fields stay private.
 - Assert stable public behavior without overfitting to incidental error wording.
 - Never return raw exception details to clients.
+
+## References
+
+- [FastAPI response models](https://fastapi.tiangolo.com/tutorial/response-model/)

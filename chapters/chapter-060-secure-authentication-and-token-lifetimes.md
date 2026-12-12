@@ -73,3 +73,7 @@ print(expires_at.tzinfo is not None)  # True
 ## Recap
 
 Use short-lived, narrowly scoped access tokens; design refresh rotation and revocation; and protect login, recovery, and browser storage. Generic errors, rate limits, multi-factor options, and secure cookies reduce common risks. Next, begin the data layer with relational database basics.
+
+## References
+
+- [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)

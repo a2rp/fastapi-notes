@@ -119,3 +119,7 @@ def test_unknown_task_returns_404(client):
 - Override the app's real session dependency with a test session.
 - Verify database behavior through HTTP endpoints.
 - Add integration checks against the production database engine when engine differences matter.
+
+## References
+
+- [SQLAlchemy session basics](https://docs.sqlalchemy.org/en/20/orm/session_basics.html)

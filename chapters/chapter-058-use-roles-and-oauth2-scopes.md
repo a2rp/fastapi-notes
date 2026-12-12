@@ -98,3 +98,7 @@ For a complete local permission check, set the test placeholder's granted scopes
 ## Recap
 
 Scopes name token permissions, while roles group application permissions. Declare scopes in the security scheme, require them with `Security`, and check them only after token verification. Combine scope checks with resource ownership checks. Next, compare API keys and HTTP Basic authentication.
+
+## References
+
+- [OAuth2 scopes](https://fastapi.tiangolo.com/advanced/security/oauth2-scopes/)

@@ -135,3 +135,7 @@ class Task(Base):
 - Type annotations and `mapped_column()` describe the data shape.
 - Database constraints enforce important rules for every writer.
 - `create_all()` is useful for first-time practice schemas; use migrations for schema evolution.
+
+## References
+
+- [SQLAlchemy ORM quick start](https://docs.sqlalchemy.org/en/20/orm/quickstart.html)

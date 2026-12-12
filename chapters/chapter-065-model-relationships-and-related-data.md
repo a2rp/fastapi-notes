@@ -122,3 +122,7 @@ result = [
 - `relationship()` connects related Python objects.
 - Use eager loading deliberately when building list responses.
 - Shape API responses to avoid recursive data and accidental exposure.
+
+## References
+
+- [SQLAlchemy relationship patterns](https://docs.sqlalchemy.org/en/20/orm/basic_relationships.html)

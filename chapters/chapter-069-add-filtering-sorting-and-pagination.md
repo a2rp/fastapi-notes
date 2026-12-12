@@ -124,3 +124,7 @@ def search_tasks(session: Session, q: str | None, limit: int = 20):
 - Use stable ordering for repeatable pagination.
 - Map sort choices through an allowlist, never raw SQL text.
 - Consider cursor pagination when offset paging becomes inefficient or unstable.
+
+## References
+
+- [FastAPI query parameters](https://fastapi.tiangolo.com/tutorial/query-params/)

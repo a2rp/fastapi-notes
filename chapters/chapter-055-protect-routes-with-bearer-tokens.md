@@ -78,3 +78,7 @@ Request `/account` without credentials and with `Authorization: Bearer demo-valu
 ## Recap
 
 Bearer tokens are credentials sent in the Authorization header. FastAPI can extract and document them, but extraction is not verification. Validate tokens before trusting them, avoid exposing them, and send them only over HTTPS. Next, connect an OAuth2 password login flow to token issuance.
+
+## References
+
+- [OAuth2 with Password and Bearer](https://fastapi.tiangolo.com/tutorial/security/simple-oauth2/)

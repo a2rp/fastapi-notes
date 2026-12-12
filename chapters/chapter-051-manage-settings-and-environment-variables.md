@@ -88,3 +88,7 @@ Set `SERVICE_NAME=Practice API` and `DEBUG=true` in the environment. **Expected 
 ## Recap
 
 Put environment-specific configuration outside route logic. Use typed settings to validate inputs, keep local `.env` files out of version control, and require essential configuration rather than silently using unsafe defaults. Next, manage secrets with stronger care.
+
+## References
+
+- [Settings and environment variables](https://fastapi.tiangolo.com/advanced/settings/)

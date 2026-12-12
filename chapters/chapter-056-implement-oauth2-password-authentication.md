@@ -101,3 +101,7 @@ async def account(token: Annotated[str, Depends(bearer_scheme)]):
 ## Recap
 
 FastAPI can parse legacy password forms, but that does not make the OAuth2 password grant suitable for new systems. Prefer Authorization Code with PKCE and a trusted identity provider. Bearer extraction is not token validation. Next, understand JWT access-token structure and verification.
+
+## References
+
+- [OAuth2 password flow](https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/)

@@ -109,3 +109,7 @@ async def partner_status():
 ## Recap
 
 API keys identify clients but need per-client scope, rotation, and protection. Basic auth sends reusable credentials each time and must use HTTPS. Both require server-side verification; helpers only parse and document credentials. Next, combine authentication with expiration, revocation, and safe login behavior.
+
+## References
+
+- [Security reference](https://fastapi.tiangolo.com/reference/security/)

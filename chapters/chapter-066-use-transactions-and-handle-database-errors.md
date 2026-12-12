@@ -121,3 +121,7 @@ def transfer_points(session, source_id: int, target_id: int, amount: int = 10):
 - Database constraints handle races that application-side checks cannot prevent.
 - Translate expected failures into safe, stable HTTP responses.
 - Keep transactions short and make transaction ownership clear.
+
+## References
+
+- [SQLAlchemy session transactions](https://docs.sqlalchemy.org/en/20/orm/session_transaction.html)

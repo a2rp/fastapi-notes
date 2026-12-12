@@ -65,3 +65,7 @@ if not api_token:
 ## Recap
 
 Keep secrets out of source, logs, examples, and responses. Generate strong random values, scope credentials narrowly, and rotate exposed values at their source. `.gitignore` prevents accidents but does not erase committed secrets. Next, learn authentication and authorization fundamentals.
+
+## References
+
+- [FastAPI settings](https://fastapi.tiangolo.com/advanced/settings/)

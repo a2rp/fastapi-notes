@@ -100,3 +100,7 @@ WHERE authors.id = 1;
 ## Recap
 
 Relational databases use tables, rows, keys, constraints, and SQL to store related information. Parameterize queries, enforce important invariants, and add indexes based on actual access patterns. Next, connect a FastAPI application to a database and manage sessions safely.
+
+## References
+
+- [SQLAlchemy ORM tutorial](https://docs.sqlalchemy.org/en/20/tutorial/)

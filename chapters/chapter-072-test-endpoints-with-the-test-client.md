@@ -112,3 +112,7 @@ def test_create_then_read_item():
 - Assert status, response data, headers, and auth behavior.
 - Run lifespan with a context-managed client when the app needs startup resources.
 - Keep credentials and state isolated in tests.
+
+## References
+
+- [TestClient](https://fastapi.tiangolo.com/tutorial/testing/)

@@ -141,3 +141,7 @@ def test_quantity_below_minimum_is_rejected():
 - Test an ASGI app with `TestClient` without starting a server.
 - Assert observable HTTP behavior for successes and failures.
 - Keep tests independent and meaningful.
+
+## References
+
+- [FastAPI testing](https://fastapi.tiangolo.com/tutorial/testing/)

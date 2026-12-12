@@ -138,3 +138,7 @@ async def count_tasks(session: AsyncSession = Depends(get_async_session)):
 - Await async database operations and do not share sessions concurrently.
 - Prefer explicit relationship loading to avoid surprise I/O.
 - Dispose the engine pool during application shutdown.
+
+## References
+
+- [SQLAlchemy asyncio](https://docs.sqlalchemy.org/en/20/orm/extensions/asyncio.html)
