@@ -83,3 +83,7 @@ def report_ready(event: ReportReadyEvent):
 ## Recap
 
 Callbacks and webhooks describe event-driven HTTP contracts. FastAPI can include those contracts in OpenAPI, but documentation does not implement network delivery. Secure callback destinations and make delivery retryable and idempotent. Next, customize the generated OpenAPI documentation itself.
+
+## References
+
+- [OpenAPI callbacks](https://fastapi.tiangolo.com/advanced/openapi-callbacks/)

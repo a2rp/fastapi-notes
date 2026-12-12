@@ -85,3 +85,7 @@ Run the main app and request `/internal/health`. **Expected response:** `{"statu
 ## Recap
 
 Routers organize operations inside one API; mounts attach separate ASGI applications or static applications under a prefix. Mounted apps have their own scope, so explicitly test shared middleware and security behavior. Next, learn dependency injection, the mechanism used to provide reusable values and services to routes.
+
+## References
+
+- [Sub applications](https://fastapi.tiangolo.com/advanced/sub-applications/)

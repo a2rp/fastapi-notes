@@ -93,3 +93,7 @@ Send a form with `name=Ira` and `message=Very helpful`. **Expected response:** `
 ## Recap
 
 Form data uses a different content type from JSON. Declare form fields with `Form`, validate them, and treat all submitted values as untrusted. Use multipart forms when text fields and files must travel together. Next, accept and validate uploaded files.
+
+## References
+
+- [Form data](https://fastapi.tiangolo.com/tutorial/request-forms/)

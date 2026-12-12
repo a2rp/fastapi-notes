@@ -120,3 +120,7 @@ def weekly_report():
 ## Recap
 
 Use built-in JSON serialization for ordinary API data. Choose `PlainTextResponse`, `HTMLResponse`, `FileResponse`, or `StreamingResponse` for special formats and delivery behavior. Keep file paths server-controlled and be aware that a direct response object may bypass response-model validation. Next, serve static files and HTML templates.
+
+## References
+
+- [Custom responses](https://fastapi.tiangolo.com/advanced/custom-response/)

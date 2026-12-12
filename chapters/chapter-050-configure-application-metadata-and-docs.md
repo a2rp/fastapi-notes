@@ -98,3 +98,7 @@ def list_instructors():
 ## Recap
 
 Metadata communicates the API contract; tags organize routes; documentation paths control where the schema and docs are served. Keep public metadata safe and accurate, and never treat hidden docs as route security. Next, manage configuration through environment-based settings.
+
+## References
+
+- [Metadata and docs URLs](https://fastapi.tiangolo.com/tutorial/metadata/)

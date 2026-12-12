@@ -102,3 +102,7 @@ Send `{"event_id":"evt-100","product_id":7,"change":-2}`. **Expected response:**
 ## Recap
 
 A webhook is an event-triggered HTTP request. Validate its body, authenticate the sender, respond promptly, and make processing idempotent because deliveries may repeat. Persist important work before acknowledging it. Next, document callback and event relationships in an API contract.
+
+## References
+
+- [OpenAPI webhooks](https://fastapi.tiangolo.com/advanced/openapi-webhooks/)

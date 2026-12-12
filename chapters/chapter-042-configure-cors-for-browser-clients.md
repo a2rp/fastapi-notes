@@ -89,3 +89,7 @@ Make a browser request from the listed origin and then from a different port. **
 ## Recap
 
 CORS controls browser access across origins. Configure the exact origin, methods, and headers needed, especially when credentials are involved. It is not an authentication mechanism. Next, manage application startup and shutdown with the lifespan protocol.
+
+## References
+
+- [CORS](https://fastapi.tiangolo.com/tutorial/cors/)

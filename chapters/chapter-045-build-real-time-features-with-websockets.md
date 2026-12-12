@@ -77,3 +77,7 @@ Connect a test client and send `{"message":"hello"}`. **Expected response:** `{"
 ## Recap
 
 WebSockets provide a persistent, two-way connection. Accept, validate each message, handle normal disconnects, and design authentication and scaling explicitly. Use them when real-time communication is needed, not automatically for every endpoint. Next, stream large or live HTTP responses.
+
+## References
+
+- [WebSockets](https://fastapi.tiangolo.com/advanced/websockets/)

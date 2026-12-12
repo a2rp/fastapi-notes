@@ -105,3 +105,7 @@ app.include_router(admin, prefix="/admin", tags=["admin"])
 ## Recap
 
 Prefixes produce consistent paths, tags organize documentation, and router dependencies apply shared behavior. Tags do not enforce access. Keep shared security rules explicit and verify each protected route. Next, combine applications using mounts.
+
+## References
+
+- [APIRouter](https://fastapi.tiangolo.com/tutorial/bigger-applications/)

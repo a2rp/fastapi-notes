@@ -83,3 +83,7 @@ Call the endpoint. **Expected behavior:** the response promptly confirms accepta
 ## Recap
 
 Use `BackgroundTasks` for short, best-effort work that may run after the response. It runs in the application process and is not durable. For important or lengthy jobs, use a separate worker system with persistence, retries, and monitoring. Next, create real-time connections with WebSockets.
+
+## References
+
+- [Background tasks](https://fastapi.tiangolo.com/tutorial/background-tasks/)

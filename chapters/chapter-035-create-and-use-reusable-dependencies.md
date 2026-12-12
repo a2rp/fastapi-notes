@@ -117,3 +117,7 @@ Try `/books?q=river&limit=3` and `/authors?limit=0`. **Expected behavior:** the 
 ## Recap
 
 Dependencies can parse and validate inputs, return typed shared context, and compose with other dependencies. Keep each dependency focused and avoid hard-coded authentication secrets. Next, explore sub-dependencies and how FastAPI resolves repeated dependencies.
+
+## References
+
+- [Classes as dependencies](https://fastapi.tiangolo.com/tutorial/dependencies/classes-as-dependencies/)

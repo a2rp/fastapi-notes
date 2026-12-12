@@ -98,3 +98,7 @@ Request each route with `X-Client: study-app`. **Expected result:** both receive
 ## Recap
 
 Dependencies form a graph resolved from the route outward. FastAPI normally reuses a dependency result within one request, not across requests. Disable that reuse only for a clear reason, and avoid mutable global state for user-specific values. Next, use classes as dependencies when a structured callable is helpful.
+
+## References
+
+- [Sub-dependencies](https://fastapi.tiangolo.com/tutorial/dependencies/sub-dependencies/)

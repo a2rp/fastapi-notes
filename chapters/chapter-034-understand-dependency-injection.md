@@ -89,3 +89,7 @@ Request `/books?skip=20&limit=5` and `/authors?skip=20&limit=5`. **Expected resu
 ## Recap
 
 A dependency is a callable that supplies a value or performs shared request work. `Depends` declares it, and FastAPI resolves and injects the result. Pass the function without parentheses, keep dependencies focused, and understand that default caching is scoped to a request. Next, build reusable dependencies in more detail.
+
+## References
+
+- [Dependencies](https://fastapi.tiangolo.com/tutorial/dependencies/)

@@ -87,3 +87,7 @@ app.include_router(reports, prefix="/reports")
 ## Recap
 
 Attach dependencies to a router or the whole app when they enforce shared behavior. A dependency added only for its side effect does not inject its result into the route. Keep public exceptions intentional and verify every protected path. Next, override dependencies in tests.
+
+## References
+
+- [Global dependencies](https://fastapi.tiangolo.com/tutorial/dependencies/global-dependencies/)

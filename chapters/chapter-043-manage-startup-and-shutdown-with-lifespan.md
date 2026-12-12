@@ -85,3 +85,7 @@ Run the application and request `/health`. **Expected response while running:** 
 ## Recap
 
 Use lifespan to allocate application-wide resources before serving and release them during shutdown. Keep initialization out of module imports, remember each worker owns separate memory, and let required startup failures surface. Next, schedule background work after a response is accepted.
+
+## References
+
+- [Lifespan events](https://fastapi.tiangolo.com/advanced/events/)

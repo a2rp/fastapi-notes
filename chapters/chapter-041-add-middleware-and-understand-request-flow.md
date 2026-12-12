@@ -82,3 +82,7 @@ Request `/status`. **Expected result:** the JSON body is returned and the respon
 ## Recap
 
 Middleware wraps request and response handling across an application layer. Keep it fast, understand its order, and use dependencies for route-specific logic. Avoid consuming request bodies or logging sensitive data without a deliberate design. Next, configure CORS for browser clients.
+
+## References
+
+- [Middleware](https://fastapi.tiangolo.com/tutorial/middleware/)

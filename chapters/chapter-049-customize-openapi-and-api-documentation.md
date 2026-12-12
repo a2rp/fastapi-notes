@@ -110,3 +110,7 @@ Request the OpenAPI schema. **Expected result:** it includes the `/workshops` op
 ## Recap
 
 FastAPI derives OpenAPI from your route contracts. Improve it with metadata, examples, tags, and response models. Customize the schema only for a concrete need, cache it, and never publish secrets in docs. Next, configure metadata and documentation routes.
+
+## References
+
+- [Extending OpenAPI](https://fastapi.tiangolo.com/how-to/extending-openapi/)

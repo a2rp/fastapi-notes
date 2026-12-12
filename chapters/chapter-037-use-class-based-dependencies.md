@@ -94,3 +94,7 @@ Request `/articles?page=2&size=5`. **Expected response:** `{"page":2,"size":5}`.
 ## Recap
 
 FastAPI can treat a class as a dependency and create an instance from request inputs. Use class dependencies when they make a group of values easier to manage; simple functions remain a good default. Next, manage resources that need cleanup with `yield` dependencies.
+
+## References
+
+- [Classes as dependencies](https://fastapi.tiangolo.com/tutorial/dependencies/classes-as-dependencies/)

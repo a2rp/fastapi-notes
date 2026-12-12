@@ -102,3 +102,7 @@ app.include_router(notes_router, prefix="/notes", tags=["notes"])
 ## Recap
 
 `APIRouter` groups related operations, and the main app includes each router with shared prefixes or tags. Keep app creation centralized and avoid circular imports. Next, configure router prefixes, tags, and shared rules deliberately.
+
+## References
+
+- [Bigger applications](https://fastapi.tiangolo.com/tutorial/bigger-applications/)

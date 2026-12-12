@@ -101,3 +101,7 @@ Call `/counter` twice. **Expected response:** each request returns `1` because e
 ## Recap
 
 Use `yield` dependencies to provide a resource and reliably release it. Put cleanup in `finally` or use a context manager. Be especially careful with streaming responses and never share request-scoped resources globally. Next, apply dependencies across routes or an entire application.
+
+## References
+
+- [Dependencies with yield](https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/)

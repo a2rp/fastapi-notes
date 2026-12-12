@@ -101,3 +101,7 @@ Create `templates/welcome.html` with `<h1>{{ heading }}</h1>` and create `static
 ## Recap
 
 Mount `StaticFiles` for public, fixed assets. Use templates when the server renders HTML with dynamic values, and keep template escaping enabled. Never publish private files through a public static mount. Next, organize routes into reusable routers.
+
+## References
+
+- [Static files](https://fastapi.tiangolo.com/tutorial/static-files/)

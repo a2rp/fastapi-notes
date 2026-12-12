@@ -84,3 +84,7 @@ async def inspect_upload(file: Annotated[UploadFile, File()]):
 ## Recap
 
 Declare uploads with `UploadFile` and `File`, process large files in chunks, and treat filename and content type as untrusted. Enforce limits, inspect content safely, and never use unchecked client filenames as storage paths. Next, learn to return files and other custom response types.
+
+## References
+
+- [Request files](https://fastapi.tiangolo.com/tutorial/request-files/)

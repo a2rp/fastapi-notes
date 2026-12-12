@@ -104,3 +104,7 @@ Run this test with the test runner after installing the test dependencies. **Exp
 ## Recap
 
 Use `app.dependency_overrides` to replace external or security dependencies in tests. Match the fake's expected return shape, scope overrides to a test, and clear them reliably. Next, add middleware to inspect or modify requests and responses across routes.
+
+## References
+
+- [Dependency overrides](https://fastapi.tiangolo.com/advanced/testing-dependencies/)

@@ -84,3 +84,7 @@ Request `/lines`. **Expected body:** five lines from `line 1` through `line 5`. 
 ## Recap
 
 `StreamingResponse` sends iterator output incrementally, which can lower memory use for large responses. Plan for late errors, disconnects, resource cleanup, and client behavior. Next, receive webhook requests from external systems.
+
+## References
+
+- [StreamingResponse](https://fastapi.tiangolo.com/advanced/custom-response/#streamingresponse)

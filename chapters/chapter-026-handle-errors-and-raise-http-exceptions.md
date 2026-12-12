@@ -88,3 +88,7 @@ Request `/items/2` and `/items/8`. **Expected behavior:** ID 2 returns its item 
 ## Recap
 
 Use `HTTPException` for expected HTTP failures, raise it rather than returning it, and choose a status that matches the situation. Keep sensitive diagnostics server-side. Next, accept form-encoded data when an API needs it.
+
+## References
+
+- [Handling errors](https://fastapi.tiangolo.com/tutorial/handling-errors/)
