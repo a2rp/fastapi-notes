@@ -128,3 +128,7 @@ Try `/books`, `/books?author=Leena`, and `/books/2`. **Expected behavior:** the 
 ## Recap
 
 Use paths to identify resources, HTTP methods to express actions, and query parameters to refine a collection. Consistent paths help clients predict how an API behaves. The next chapter focuses on path parameters and their types.
+
+## References
+
+- [Path operation configuration](https://fastapi.tiangolo.com/tutorial/path-operation-configuration/)

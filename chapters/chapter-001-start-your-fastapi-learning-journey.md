@@ -177,3 +177,7 @@ def list_books():
 ## Chapter recap
 
 An API lets separate programs communicate through a defined interface. FastAPI connects HTTP methods and paths to Python functions, validates data, and converts returned values into responses. Practice by predicting, running, and modifying every example. The next chapter introduces the request and response rules used by web APIs.
+
+## References
+
+- [FastAPI documentation](https://fastapi.tiangolo.com/)

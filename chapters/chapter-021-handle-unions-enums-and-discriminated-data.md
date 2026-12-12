@@ -105,3 +105,7 @@ A valid cash body is `{"payment":{"method":"cash","received_amount":20}}`. A val
 ## Recap
 
 Unions describe alternatives, enums name a controlled set of values, and discriminated unions use a field to select a nested model. Explicit choices make validation errors and API contracts easier to understand. Next, shape responses with response models.
+
+## References
+
+- [Pydantic unions](https://docs.pydantic.dev/latest/concepts/unions/)

@@ -162,3 +162,7 @@ Run the file with `python check_environment.py` while the environment is active.
 
 A virtual environment isolates package installations for one project. Verify the Python interpreter, create and activate `.venv`, install packages through that interpreter, record dependencies, and ignore generated or secret files. The next chapter installs FastAPI and starts a server.
 
+
+## References
+
+- [FastAPI virtual environments](https://fastapi.tiangolo.com/virtual-environments/)

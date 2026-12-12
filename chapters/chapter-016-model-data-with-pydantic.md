@@ -122,3 +122,7 @@ Send `{"username":"Nila","age":22}`. **Expected result:** the returned biography
 ## Recap
 
 Pydantic models define structured data with types, required fields, and defaults. FastAPI uses those models to validate request bodies. Read model fields as attributes, use `model_dump()` when a dictionary is needed, and design input models to accept only data clients should control. Next, work with field defaults and constraints in more detail.
+
+## References
+
+- [Pydantic models](https://docs.pydantic.dev/latest/concepts/models/)

@@ -112,3 +112,7 @@ def set_dark_mode(response: Response):
 ## Recap
 
 Use `Header` and `Cookie` to declare request metadata, and use `Response.set_cookie()` to set browser cookies. Treat all client-supplied metadata as untrusted, and configure sensitive cookies with HTTPS and suitable security flags. Next, handle errors with deliberate HTTP responses.
+
+## References
+
+- [Headers and cookies](https://fastapi.tiangolo.com/tutorial/header-params/)

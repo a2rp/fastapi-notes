@@ -118,3 +118,7 @@ Create an empty `app/__init__.py`, start the app from the project root, then req
 ## Recap
 
 Keep the first app small, then separate routes, schemas, and other responsibilities when there is a clear benefit. Run from the project root and avoid circular imports. The next chapter takes a closer look at the FastAPI application object itself.
+
+## References
+
+- [Bigger applications](https://fastapi.tiangolo.com/tutorial/bigger-applications/)

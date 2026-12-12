@@ -119,3 +119,7 @@ Try `/items?q=pen`, `/items?limit=2`, and `/items?limit=0`. **Expected behavior:
 ## Recap
 
 Query parameters follow `?`, and multiple values are separated by `&`. FastAPI derives their types from annotations, supports defaults and repeated list values, and validates conversions. Keep secrets out of URLs. Next, learn how optional values and defaults work in more detail.
+
+## References
+
+- [Query parameters](https://fastapi.tiangolo.com/tutorial/query-params/)

@@ -98,3 +98,7 @@ Send `{"name":"Mug","price":8.0}`. **Expected response:** the output contains `i
 ## Recap
 
 Request models describe accepted input; response models describe safe, stable output. Use separate public models to prevent accidental data exposure and to validate the server's own response. Next, learn how returned models are serialized and how to control response fields.
+
+## References
+
+- [Response models](https://fastapi.tiangolo.com/tutorial/response-model/)

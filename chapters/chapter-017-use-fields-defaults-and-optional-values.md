@@ -98,3 +98,7 @@ Create two objects with `ProductInput(name="Tea", price=2.5)` and `ProductInput(
 ## Recap
 
 `Field` adds constraints and documentation, defaults determine whether a field can be omitted, and `None` determines whether a value can be null. Use `exclude_unset=True` to preserve omitted-versus-supplied meaning in partial updates, and `default_factory` for mutable defaults. Next, model nested data.
+
+## References
+
+- [Pydantic fields](https://docs.pydantic.dev/latest/concepts/fields/)

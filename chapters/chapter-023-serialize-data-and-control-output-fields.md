@@ -84,3 +84,7 @@ def read_profile():
 ## Recap
 
 Serialization converts Python values into JSON-compatible output. `model_dump()` creates Python data, and its JSON mode handles types that need JSON encoding. Include/exclude settings affect shape, so use them deliberately and test whether an absent field and a null field mean different things. Next, choose correct response status codes and headers.
+
+## References
+
+- [Pydantic serialization](https://docs.pydantic.dev/latest/concepts/serialization/)

@@ -110,3 +110,7 @@ Send `{"title":"Small Gardens", "pages":120}` as JSON. **Expected response:** `{
 ## Recap
 
 Use a Pydantic model to describe the JSON shape accepted by an endpoint. FastAPI parses and validates the body, creates a model instance, and reports invalid input before the handler executes. Keep body, path, and query inputs distinct. Next, learn how Pydantic models describe data in more detail.
+
+## References
+
+- [Request body](https://fastapi.tiangolo.com/tutorial/body/)

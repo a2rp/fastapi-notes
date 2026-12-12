@@ -100,3 +100,7 @@ Construct `TagInput(value="  FastAPI  ")`. **Expected result:** the stored value
 ## Recap
 
 Use `field_validator` for one field and `model_validator` for rules involving multiple fields. Return normalized values deliberately, raise `ValueError` for invalid data, and keep validators fast and predictable. Next, handle unions and fixed sets of choices.
+
+## References
+
+- [Pydantic validators](https://docs.pydantic.dev/latest/concepts/validators/)

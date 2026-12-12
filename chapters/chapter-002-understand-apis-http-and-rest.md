@@ -161,3 +161,7 @@ def create_task(task: TaskInput):
 ## Recap
 
 HTTP requests combine a method, path, headers, and sometimes a body. Responses contain a status code, headers, and sometimes a body. Resource-oriented routes and consistent status codes make an API easier for people and programs to use. The next chapter reviews the Python features used in the examples.
+
+## References
+
+- [FastAPI first steps](https://fastapi.tiangolo.com/tutorial/first-steps/)

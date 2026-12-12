@@ -116,3 +116,7 @@ Send `{"participant":"Ira","sessions":["api","python","api"]}`. **Expected respo
 ## Recap
 
 Type list and dictionary contents explicitly, constrain both collection size and individual values when needed, and choose sets only when uniqueness matters more than order. JSON arrays can be validated as Python sets, but do not promise a set's ordering. Next, write custom validation rules for domain-specific values.
+
+## References
+
+- [Pydantic standard library types](https://docs.pydantic.dev/latest/concepts/types/)

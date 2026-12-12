@@ -174,3 +174,7 @@ print(count_available(inventory))  # 2
 ## Recap
 
 Variables refer to values; lists hold ordered items; dictionaries map keys to values; conditions and loops control repeated work; functions organize behavior; and type hints explain intended data types. These are the building blocks of FastAPI routes and models. Next, prepare an isolated Python project environment.
+
+## References
+
+- [Python tutorial](https://docs.python.org/3/tutorial/)

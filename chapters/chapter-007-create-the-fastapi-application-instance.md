@@ -118,3 +118,7 @@ Run the server using the module and object name. **Expected behavior:** `/` retu
 ## Recap
 
 The application instance is the central object to which routes and configuration are attached. The server imports a particular object from a particular module. Metadata helps describe the API but does not set package versions or secure endpoints. Next, study path operations in detail.
+
+## References
+
+- [FastAPI application](https://fastapi.tiangolo.com/tutorial/first-steps/)

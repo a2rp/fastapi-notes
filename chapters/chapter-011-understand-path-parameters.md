@@ -129,3 +129,7 @@ Try `/chapters/3`, `/chapters/0`, and `/chapters/abc`. **Expected behavior:** 3 
 ## Recap
 
 Braces mark path parameters, matching function parameters receive their values, and type hints enable conversion and validation. Use fixed routes before overlapping variable routes, and remember that a valid identifier may still refer to a missing record. Next, use query parameters to filter or control collection results.
+
+## References
+
+- [Path parameters](https://fastapi.tiangolo.com/tutorial/path-params/)

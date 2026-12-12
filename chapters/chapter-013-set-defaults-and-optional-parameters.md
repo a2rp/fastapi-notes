@@ -97,3 +97,7 @@ Try `/greeting`, `/greeting?name=Ravi`, and `/greeting?name=Ravi&shout=true`. **
 ## Recap
 
 A missing default means required input; a default value makes the input optional. A union with `None` describes nullable values, while the default describes whether omission is allowed. Use safe defaults and preserve the distinction between omitted and explicitly supplied fields when updates need it. Next, add constraints and clearer validation messages.
+
+## References
+
+- [Query parameters](https://fastapi.tiangolo.com/tutorial/query-params/)

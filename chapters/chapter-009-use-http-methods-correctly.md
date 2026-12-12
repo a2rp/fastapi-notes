@@ -110,3 +110,7 @@ Send a POST body such as `{"title":"Review methods"}`, then GET `/tasks`. **Expe
 ## Recap
 
 Use GET to read, POST to create, PUT to replace, PATCH to partially update, and DELETE to remove. Design operations so retries and side effects behave predictably. Next, choose clear URL paths for the resources those operations act on.
+
+## References
+
+- [HTTP request methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)

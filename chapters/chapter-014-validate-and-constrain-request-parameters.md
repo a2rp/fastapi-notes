@@ -114,3 +114,7 @@ Try `/search`, `/search?q=x`, `/search?limit=80`, and `/search?offset=-1`. **Exp
 ## Recap
 
 Use type hints for basic conversion and `Path` or `Query` constraints for numeric ranges, text lengths, and patterns. Explain constraints with descriptions. Validation checks the request's shape; it does not prove that a resource exists or that a user is authorized. Next, receive structured JSON request bodies.
+
+## References
+
+- [Query parameter validation](https://fastapi.tiangolo.com/tutorial/query-params-str-validations/)

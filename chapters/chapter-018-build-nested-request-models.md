@@ -131,3 +131,7 @@ Send a body with one package whose weight is `1.5`. **Expected response:** recip
 ## Recap
 
 Nested Pydantic models represent nested JSON, and lists of models validate each element. Access nested values through attributes, and keep client-controlled input separate from values the server must calculate. Next, validate collection types such as lists and dictionaries.
+
+## References
+
+- [Nested models](https://fastapi.tiangolo.com/tutorial/body-nested-models/)

@@ -129,3 +129,7 @@ def version():
 ## Recap
 
 A decorator registers a method and path, and the function below it computes a response. Start with simple `def` handlers, return values that are safe for clients, and test through HTTP when you want to verify the route. The next chapter compares HTTP methods and their intended behavior.
+
+## References
+
+- [Path operation decorators](https://fastapi.tiangolo.com/tutorial/first-steps/)

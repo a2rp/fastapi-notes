@@ -138,3 +138,7 @@ Start the server and request `/hello`. **Expected response:** `{"greeting":"Hell
 ## Recap
 
 Install packages inside the active project environment, create a `FastAPI` object, attach routes with decorators, and run a development server. A route is testable only while the server is running. Next, organize code so a growing API stays readable.
+
+## References
+
+- [FastAPI installation](https://fastapi.tiangolo.com/#installation)

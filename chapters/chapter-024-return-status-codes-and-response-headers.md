@@ -94,3 +94,7 @@ def create_note(response: Response):
 ## Recap
 
 Status codes communicate outcome; headers describe response metadata; the body carries data. Use 201 for creation and 204 only when returning no body. Choose codes and headers that match the API's documented behavior. Next, read and set request headers and cookies.
+
+## References
+
+- [Response status code](https://fastapi.tiangolo.com/tutorial/response-status-code/)
